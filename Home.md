@@ -1,1 +1,1 @@
-[Virus Victim Analogy]("https://docs.google.com/presentation/d/1jiwwvvxCRwdvQ2iFtaxfgZdf_rqyoOyExXHdb68ox7s/embed?start=false&loop=false&delayms=10000")
+[Virus Victim Analogy](https://docs.google.com/presentation/d/1jiwwvvxCRwdvQ2iFtaxfgZdf_rqyoOyExXHdb68ox7s/embed?start=false&loop=false&delayms=10000)
